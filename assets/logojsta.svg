@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" width="220" height="56" role="img" aria-label="J-STA Jana Statica Structural Analysis">
+  <defs>
+    <linearGradient id="jstaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <!-- Portal Frame Emblem -->
+  <rect x="4" y="4" width="48" height="48" rx="10" fill="url(#jstaGrad)"/>
+  <!-- Portal columns & beam -->
+  <path d="M15 41 L15 16 L41 16 L41 41" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bending moment curve inside portal -->
+  <path d="M15 20 Q28 33 41 20" fill="none" stroke="#BAE6FD" stroke-width="2.2" stroke-dasharray="3 2"/>
+  <!-- Support triangles -->
+  <polygon points="15,41 11,46 19,46" fill="#FFFFFF"/>
+  <polygon points="41,41 37,46 45,46" fill="#FFFFFF"/>
+  <!-- Wordmark -->
+  <text x="64" y="29" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#1D4ED8" letter-spacing="0.5">J-STA <tspan font-size="13" font-weight="600" fill="#0EA5E9">v.1</tspan></text>
+  <text x="64" y="45" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="0.4">JANA STATICA ANALYSIS</text>
+</svg>
